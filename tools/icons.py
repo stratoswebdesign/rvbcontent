@@ -300,7 +300,33 @@ def i_result():  # mérhető eredmény – kijelző görbével
     return obj, fx
 
 
+def i_team():  # csapat – három munkatárs, egy közös körön
+    obj = []
+    for (x, y) in [(2.2, 2.2), (1.7, 4.0), (4.0, 1.7)]:  # hátulról előre
+        obj += cyl_v(x, y, Z, Z + 1.6, 0.66)
+        obj += sphere(x, y, Z + 2.12, 0.46)
+    cx, cy = P(3, 3, Z + 0.05)
+    fx = ['<ellipse class="orbit" cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f"/>' % (cx, cy, 2.45 * C * S * 1.414, 2.45 * SN * S * 1.414)]
+    fx.append('<circle class="f-e" cx="%.1f" cy="%.1f" r="1.8"/>' % P(2.2, 2.2, Z + 2.95))
+    return obj, fx
+
+
+def i_place():  # helyszín – épület, néhány ablakban fény
+    obj = box(1.4, 1.4, Z, 3.2, 3.2, 3.4)
+    fx = []
+    for i in range(3):
+        for j in range(3):
+            x0, z0 = 1.75 + i * 0.95, Z + 0.55 + j * 1.0
+            lit = (i, j) in ((1, 2), (2, 0))
+            (fx if lit else obj).append(face_y(x0, x0 + 0.55, 4.6, z0, z0 + 0.6, "f-e" if lit else "f-g"))
+            y0 = 1.75 + i * 0.95
+            obj.append(face_x(4.6, y0, y0 + 0.55, z0, z0 + 0.6, "f-g"))
+    return obj, fx
+
+
 ICONS = {
+    "team": i_team,
+    "place": i_place,
     "camera": i_camera,
     "clapper": i_clapper,
     "product": i_product,

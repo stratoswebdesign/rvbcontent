@@ -125,6 +125,9 @@ def head(meta):
     ld_html = "".join('  <script type="application/ld+json">%s</script>\n' % json.dumps(x, ensure_ascii=False) for x in ld)
     og_desc = meta.get("ogDescription", meta["description"])
     intro = " data-intro" if meta.get("intro") else ""
+    # Szolgáltatásoldalak: saját mozgó elemek (assets/css/svc.css, assets/js/svc.js), csak ezeken töltődnek be.
+    svc_css = '  <link rel="stylesheet" href="%s">\n' % asset("/assets/css/svc.css") if meta.get("service") else ""
+    svc_js = '  <script src="%s" defer></script>\n' % asset("/assets/js/svc.js") if meta.get("service") else ""
     return f"""<!doctype html>
 <html lang="hu"{intro}>
 <head>
@@ -149,12 +152,12 @@ def head(meta):
   <link rel="preload" href="/assets/fonts/big-shoulders-display-300-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{asset("/assets/css/fonts.css")}">
   <link rel="stylesheet" href="{asset("/assets/css/style.css")}">
-  {BOOT}
+{svc_css}  {BOOT}
   <script src="{VENDOR}/gsap.min.js" defer></script>
   <script src="{VENDOR}/ScrollTrigger.min.js" defer></script>
   <script src="{VENDOR}/lenis.min.js" defer></script>
   <script src="{asset("/assets/js/main.js")}" defer></script>
-{ld_html}</head>
+{svc_js}{ld_html}</head>
 <body>
 """
 

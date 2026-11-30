@@ -31,6 +31,10 @@
           <a class="link" href="/egyuttmukodes/">Formák és árak</a>
         </div>
       </div>
+      <figure class="svc-badge" aria-hidden="true" data-badge data-echo>
+        <div class="svc-badge__frame crop"><!--icon:chart--></div>
+        <figcaption class="svc-badge__osd"><span class="svc-badge__rec">Meta · TikTok · Google</span><span>Havi riport</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -43,6 +47,29 @@
       <p>A videót egy produkciós cég forgatja, a hirdetést egy másik csapat futtatja. A hirdetési csapat két hét után új kreatívot kér, a produkciós cég új ajánlatot küld. A kampány közben áll.</p>
       <p>Nálunk ugyanaz a csapat forgat és hirdet. A hirdetési vágások már a forgatás előtt bekerülnek a tervbe, így van miből tesztelni, és van mivel cserélni.</p>
     </div>
+    <figure class="relay svc-wide" data-relay>
+      <div class="relay__half relay__half--split">
+        <span class="label">Két csapat</span>
+        <div class="relay__lane">
+          <span class="relay__node">Produkciós cég</span>
+          <span class="relay__wire"><span class="relay__msg relay__msg--a">Új kreatívot kér</span><span class="relay__msg relay__msg--b">Új ajánlatot küld</span></span>
+          <span class="relay__node">Hirdetési csapat</span>
+        </div>
+        <span class="relay__stall"><span class="relay__pause" aria-hidden="true"></span>A kampány közben áll</span>
+      </div>
+      <div class="relay__half relay__half--loop">
+        <span class="label label--signal">Egy csapat</span>
+        <div class="relay__loop">
+          <svg class="relay__ring" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="78"/></svg>
+          <span class="relay__orbit" aria-hidden="true"><span class="relay__dot"></span></span>
+          <span class="relay__stop" style="--a: 0deg">Forgatás</span>
+          <span class="relay__stop" style="--a: 90deg">Hirdetési vágások</span>
+          <span class="relay__stop" style="--a: 180deg">Teszt</span>
+          <span class="relay__stop" style="--a: 270deg">Csere</span>
+        </div>
+      </div>
+      <figcaption class="visually-hidden">Két csapatnál a kreatívcsere közben a kampány áll; egy csapatnál a forgatás, a hirdetési vágások, a teszt és a csere egy körben fut.</figcaption>
+    </figure>
   </div>
 </section>
 

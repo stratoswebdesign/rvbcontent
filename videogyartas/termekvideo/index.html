@@ -23,11 +23,13 @@
   <link rel="preload" href="/assets/fonts/big-shoulders-display-300-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=93c405bb">
   <link rel="stylesheet" href="/assets/css/style.css?v=3094de08">
+  <link rel="stylesheet" href="/assets/css/svc.css?v=8c50ad36">
   <script>(function(d){var r=matchMedia("(prefers-reduced-motion: reduce)").matches;d.classList.add("js");if(r)d.classList.add("is-still");else d.classList.add("js-pending");try{if(localStorage.getItem("rvb-motion")==="paused")d.classList.add("is-paused");if(!r&&d.hasAttribute("data-intro")&&!sessionStorage.getItem("rvb-intro")){d.classList.add("is-intro");sessionStorage.setItem("rvb-intro","1")}}catch(e){}setTimeout(function(){d.classList.remove("js-pending","is-intro")},3000)})(document.documentElement)</script>
   <script src="/assets/js/vendor/gsap.min.js" defer></script>
   <script src="/assets/js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="/assets/js/vendor/lenis.min.js" defer></script>
   <script src="/assets/js/main.js?v=aecddc70" defer></script>
+  <script src="/assets/js/svc.js?v=ad1a524e" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Főoldal", "item": "https://rvbcontent.hu/"}, {"@type": "ListItem", "position": 2, "name": "Videógyártás", "item": "https://rvbcontent.hu/videogyartas/"}, {"@type": "ListItem", "position": 3, "name": "Termékvideó", "item": "https://rvbcontent.hu/videogyartas/termekvideo/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Termékvideó készítés", "serviceType": "Termékvideó", "description": "Termékvideó készítés, ami görgetés közben is megállít: termékbemutató videó webshopba, rövid hirdetési formátumok és fotók egyetlen forgatásból. Kérj ajánlatot!", "url": "https://rvbcontent.hu/videogyartas/termekvideo/", "provider": {"@id": "https://rvbcontent.hu/#org"}, "areaServed": {"@type": "Country", "name": "Magyarország"}, "inLanguage": "hu-HU"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hány terméket lehet egy nap alatt leforgatni?", "acceptedAnswer": {"@type": "Answer", "text": "A termékektől és a felvételek típusától függ. A konzultáción összeállítjuk a listát, és megmondjuk, hány forgatási nap kell."}}, {"@type": "Question", "name": "Kell szereplő a termékvideóhoz?", "acceptedAnswer": {"@type": "Answer", "text": "Nem mindig. Ha a használat a fontos, igen; ha az anyag és a részletek, akkor a termék önmagában is elég."}}, {"@type": "Question", "name": "Készítetek termékfotót is?", "acceptedAnswer": {"@type": "Answer", "text": "Igen, ugyanazon a forgatási napon, egységes vizuális világban."}}, {"@type": "Question", "name": "Hol forgattok?", "acceptedAnswer": {"@type": "Answer", "text": "Nincs saját stúdiónk: a telephelyeden, üzletben vagy bérelt helyszínen forgatunk, az egész országban."}}]}</script>
@@ -93,22 +95,43 @@
               <a class="link" href="/egyuttmukodes/">Formák és árak</a>
             </div>
           </div>
+          <figure class="svc-badge" aria-hidden="true" data-badge data-echo>
+            <div class="svc-badge__frame crop"><svg class="ico ico--product" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><g class="ico__base"><polygon class="b-l" points="17.9,85.0 60.0,109.3 60.0,106.4 17.9,82.1"/><polygon class="b-r" points="102.1,85.0 60.0,109.3 60.0,106.4 102.1,82.1"/><polygon class="b-t" points="60.0,57.8 102.1,82.1 60.0,106.4 17.9,82.1"/><line class="edge" x1="60.0" y1="109.3" x2="60.0" y2="106.4"/><polygon class="b-rim" points="60.0,57.8 102.1,82.1 60.0,106.4 17.9,82.1"/><ellipse class="pool" cx="60.0" cy="82.1" rx="27.6" ry="15.9"/></g><g class="ico__obj"><polygon class="f-l" points="60.0,96.1 57.5,96.0 55.0,95.8 52.5,95.4 50.1,94.9 47.9,94.2 45.7,93.4 43.8,92.5 42.0,91.5 40.4,90.3 39.0,89.1 37.8,87.8 36.9,86.4 36.3,85.0 35.9,83.6 35.8,82.1 35.8,79.0 35.9,80.4 36.3,81.9 36.9,83.3 37.8,84.7 39.0,86.0 40.4,87.2 42.0,88.3 43.8,89.4 45.7,90.3 47.9,91.1 50.1,91.8 52.5,92.3 55.0,92.7 57.5,92.9 60.0,93.0"/><polygon class="f-r" points="84.2,82.1 84.1,83.6 83.7,85.0 83.1,86.4 82.2,87.8 81.0,89.1 79.6,90.3 78.0,91.5 76.2,92.5 74.3,93.4 72.1,94.2 69.9,94.9 67.5,95.4 65.0,95.8 62.5,96.0 60.0,96.1 60.0,93.0 62.5,92.9 65.0,92.7 67.5,92.3 69.9,91.8 72.1,91.1 74.3,90.3 76.2,89.4 78.0,88.3 79.6,87.2 81.0,86.0 82.2,84.7 83.1,83.3 83.7,81.9 84.1,80.4 84.2,79.0"/><polygon class="f-t" points="77.1,88.9 74.8,90.1 72.1,91.1 69.3,91.9 66.3,92.5 63.2,92.9 60.0,93.0 56.8,92.9 53.7,92.5 50.7,91.9 47.9,91.1 45.2,90.1 42.9,88.9 40.8,87.5 39.0,86.0 37.6,84.3 36.6,82.6 36.0,80.8 35.8,79.0 36.0,77.1 36.6,75.3 37.6,73.6 39.0,72.0 40.8,70.4 42.9,69.1 45.2,67.9 47.9,66.8 50.7,66.0 53.7,65.4 56.8,65.1 60.0,65.0 63.2,65.1 66.3,65.4 69.3,66.0 72.1,66.8 74.8,67.9 77.1,69.1 79.2,70.4 81.0,72.0 82.4,73.6 83.4,75.3 84.0,77.1 84.2,79.0 84.0,80.8 83.4,82.6 82.4,84.3 81.0,86.0 79.2,87.5"/><polygon class="rim" points="77.1,88.9 74.8,90.1 72.1,91.1 69.3,91.9 66.3,92.5 63.2,92.9 60.0,93.0 56.8,92.9 53.7,92.5 50.7,91.9 47.9,91.1 45.2,90.1 42.9,88.9 40.8,87.5 39.0,86.0 37.6,84.3 36.6,82.6 36.0,80.8 35.8,79.0 36.0,77.1 36.6,75.3 37.6,73.6 39.0,72.0 40.8,70.4 42.9,69.1 45.2,67.9 47.9,66.8 50.7,66.0 53.7,65.4 56.8,65.1 60.0,65.0 63.2,65.1 66.3,65.4 69.3,66.0 72.1,66.8 74.8,67.9 77.1,69.1 79.2,70.4 81.0,72.0 82.4,73.6 83.4,75.3 84.0,77.1 84.2,79.0 84.0,80.8 83.4,82.6 82.4,84.3 81.0,86.0 79.2,87.5"/><polygon class="f-l" points="44.4,79.0 60.0,88.0 60.0,70.0 44.4,61.0"/><polygon class="f-r" points="75.6,79.0 60.0,88.0 60.0,70.0 75.6,61.0"/><polygon class="f-t" points="60.0,52.0 75.6,61.0 60.0,70.0 44.4,61.0"/><line class="edge" x1="60.0" y1="88.0" x2="60.0" y2="70.0"/><polygon class="rim" points="60.0,52.0 75.6,61.0 60.0,70.0 44.4,61.0"/><polygon class="f-g" points="72.5,74.9 63.1,80.3 63.1,77.2 72.5,71.8"/></g><g class="ico__fx"><ellipse class="orbit" cx="60.0" cy="67.7" rx="28.1" ry="16.2"/><circle class="f-e" cx="88.1" cy="67.7" r="2"/></g></svg></div>
+            <figcaption class="svc-badge__osd"><span class="svc-badge__rec">Termékvideó</span><span>Termékoldal · hirdetés · Reels</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="section section--rule chapter" aria-labelledby="ch-1">
+    <section class="section section--rule chapter chapter--media chapter--tt" aria-labelledby="ch-1">
       <div class="wrap grid">
         <div class="chapter__head"><span class="mono">01</span><span class="label">Hol dolgozik</span></div>
         <div class="chapter__body">
           <h2 class="d-3 chapter__title" id="ch-1">Egy terméket háromféleképpen néznek meg.</h2>
-          <ul class="list">
+          <ul class="list" data-tt-list>
             <li><b>A termékoldalon.</b> A vevő már érdeklődik. A videó megmutatja, amit a fotó nem: méretet, anyagot, használatot.</li>
             <li><b>A hirdetésben.</b> A vevő még nem keres. A videónak az első másodpercekben kell megállítania.</li>
             <li><b>A social médiában.</b> Rövid, álló formátumban, ahol a termék a hétköznapokban látszik.</li>
           </ul>
           <p>Ezért nem egy termékvideót forgatunk, hanem egy felhasználási tervet: melyik vágás hova kerül, milyen hosszban.</p>
         </div>
+        <figure class="turntable svc-aside" data-turntable aria-hidden="true">
+          <div class="turntable__frame crop" data-tt-frame>
+            <span class="turntable__osd"><span data-tt-ratio>16:9</span><span data-tt-place>Termékoldal</span></span>
+            <div class="turntable__stage">
+              <div class="turntable__cube" data-tt-cube>
+                <span class="turntable__face turntable__face--f"></span><span class="turntable__face turntable__face--b"></span>
+                <span class="turntable__face turntable__face--l"></span><span class="turntable__face turntable__face--r"></span>
+                <span class="turntable__face turntable__face--t"></span>
+              </div>
+              <span class="turntable__disc"></span>
+            </div>
+            <span class="turntable__note turntable__note--1" data-tt-note>Méret</span>
+            <span class="turntable__note turntable__note--2" data-tt-note>Anyag</span>
+            <span class="turntable__note turntable__note--3" data-tt-note>Használat</span>
+          </div>
+          <figcaption class="label">Egy forgatás · három helyre vágva</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -138,12 +161,12 @@
         <div class="chapter__body">
           <h2 class="d-3 chapter__title" id="ch-3">A termék a főszereplő. A sorrendet a vevő kérdései adják.</h2>
           <p>Előbb összegyűjtjük, mit kérdez a vevő a vásárlás előtt, és a videó ezekre válaszol, sorban. Ami nem segít a döntésben, kimarad.</p>
-          <ul class="list">
-            <li><b>01 – Konzultáció.</b> Te célt, közönséget és keretet adsz. Mi megmondjuk, milyen gyártás vezet oda.</li>
-            <li><b>02 – Felhasználási terv.</b> Te jóváhagyod. Mi megírjuk, melyik anyag hol, milyen formátumban fut.</li>
-            <li><b>03 – Forgatás és vágás.</b> Te egy napot adsz. Mi az előre rögzített napon átadjuk.</li>
-            <li><b>04 – Kampány és riport.</b> Te havonta döntesz. Mi futtatjuk és mérjük.</li>
-          </ul>
+          <ol class="duet" data-duet>
+            <li class="duet__step"><span class="duet__n" aria-hidden="true">01</span><b class="duet__t">Konzultáció.</b> <span class="duet__lane"><span class="duet__who">Te</span> célt, közönséget és keretet adsz.</span> <span class="duet__lane duet__lane--mi"><span class="duet__who">Mi</span> megmondjuk, milyen gyártás vezet oda.</span></li>
+            <li class="duet__step"><span class="duet__n" aria-hidden="true">02</span><b class="duet__t">Felhasználási terv.</b> <span class="duet__lane"><span class="duet__who">Te</span> jóváhagyod.</span> <span class="duet__lane duet__lane--mi"><span class="duet__who">Mi</span> megírjuk, melyik anyag hol, milyen formátumban fut.</span></li>
+            <li class="duet__step"><span class="duet__n" aria-hidden="true">03</span><b class="duet__t">Forgatás és vágás.</b> <span class="duet__lane"><span class="duet__who">Te</span> egy napot adsz.</span> <span class="duet__lane duet__lane--mi"><span class="duet__who">Mi</span> az előre rögzített napon átadjuk.</span></li>
+            <li class="duet__step"><span class="duet__n" aria-hidden="true">04</span><b class="duet__t">Kampány és riport.</b> <span class="duet__lane"><span class="duet__who">Te</span> havonta döntesz.</span> <span class="duet__lane duet__lane--mi"><span class="duet__who">Mi</span> futtatjuk és mérjük.</span></li>
+          </ol>
         </div>
       </div>
     </section>

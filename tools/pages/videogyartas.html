@@ -32,6 +32,10 @@
           <a class="link" href="/egyuttmukodes/">Formák és árak</a>
         </div>
       </div>
+      <figure class="svc-badge" aria-hidden="true" data-badge data-echo>
+        <div class="svc-badge__frame crop"><!--icon:camera--></div>
+        <figcaption class="svc-badge__osd"><span class="svc-badge__rec">Videógyártás</span><span>4 filmtípus · 1 forgatási nap</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -54,35 +58,55 @@
       <span class="label">Amit gyártunk</span>
       <h2 class="d-2" id="filmtipusok-title" data-split>Négy filmtípus. Mindegyik másra való.</h2>
     </div>
-    <div class="offer-cards" data-stagger>
-      <a class="offer-card ico-host" href="/videogyartas/imazsfilm/" data-tilt>
-        <!--icon:camera-->
-        <span class="label">Szolgáltatás</span>
-        <h3 class="d-3">Imázsfilm</h3>
-        <p>A céged egy filmben, sok vágásban.</p>
-        <span class="offer-card__more" aria-hidden="true">Részletek →</span>
-      </a>
-      <a class="offer-card ico-host" href="/videogyartas/reklamfilm/" data-tilt>
-        <!--icon:clapper-->
-        <span class="label">Szolgáltatás</span>
-        <h3 class="d-3">Reklámfilm</h3>
-        <p>Online és TV-kampányokhoz.</p>
-        <span class="offer-card__more" aria-hidden="true">Részletek →</span>
-      </a>
-      <a class="offer-card ico-host" href="/videogyartas/termekvideo/" data-tilt>
-        <!--icon:product-->
-        <span class="label">Szolgáltatás</span>
-        <h3 class="d-3">Termékvideó</h3>
-        <p>Webshopba, hirdetésbe, Reelsbe.</p>
-        <span class="offer-card__more" aria-hidden="true">Részletek →</span>
-      </a>
-      <a class="offer-card ico-host" href="/videogyartas/toborzo-video/" data-tilt>
-        <!--icon:person-->
-        <span class="label">Szolgáltatás</span>
-        <h3 class="d-3">Toborzó videó</h3>
-        <p>Megmutatja, milyen nálatok dolgozni.</p>
-        <span class="offer-card__more" aria-hidden="true">Részletek →</span>
-      </a>
+    <div class="dial" data-dial>
+      <div class="dial__wheel">
+        <div class="dial__face" aria-hidden="true"><span class="dial__notch"></span></div>
+        <div class="dial__tabs" role="tablist" aria-label="Filmtípusok">
+          <button class="dial__tab" type="button" role="tab" id="dial-tab-1" aria-controls="dial-panel-1" aria-selected="true" style="--a: -135deg"><span class="mono">01</span> Imázsfilm</button>
+          <button class="dial__tab" type="button" role="tab" id="dial-tab-2" aria-controls="dial-panel-2" aria-selected="false" style="--a: -45deg"><span class="mono">02</span> Reklámfilm</button>
+          <button class="dial__tab" type="button" role="tab" id="dial-tab-3" aria-controls="dial-panel-3" aria-selected="false" style="--a: 45deg"><span class="mono">03</span> Termékvideó</button>
+          <button class="dial__tab" type="button" role="tab" id="dial-tab-4" aria-controls="dial-panel-4" aria-selected="false" style="--a: 135deg"><span class="mono">04</span> Toborzó videó</button>
+        </div>
+      </div>
+      <div class="dial__screen crop">
+        <div class="dial__osd" aria-hidden="true"><span class="dial__rec">Mód</span><span data-dial-count>01 / 04</span></div>
+        <div class="dial__panel" role="tabpanel" id="dial-panel-1" aria-labelledby="dial-tab-1">
+          <div class="dial__ico ico-host"><!--icon:camera--></div>
+          <div class="dial__copy">
+            <h3 class="d-3">Imázsfilm</h3>
+            <p>A céged egy filmben, sok vágásban.</p>
+            <p class="dial__spec">16:9 · 10–15 rövid vágás</p>
+            <a class="link" href="/videogyartas/imazsfilm/">Imázsfilm készítés <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="dial__panel" role="tabpanel" id="dial-panel-2" aria-labelledby="dial-tab-2">
+          <div class="dial__ico ico-host"><!--icon:clapper--></div>
+          <div class="dial__copy">
+            <h3 class="d-3">Reklámfilm</h3>
+            <p>Online és TV-kampányokhoz.</p>
+            <p class="dial__spec">6 · 15 · 30 mp hirdetési vágások</p>
+            <a class="link" href="/videogyartas/reklamfilm/">Reklámfilm készítés <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="dial__panel" role="tabpanel" id="dial-panel-3" aria-labelledby="dial-tab-3">
+          <div class="dial__ico ico-host"><!--icon:product--></div>
+          <div class="dial__copy">
+            <h3 class="d-3">Termékvideó</h3>
+            <p>Webshopba, hirdetésbe, Reelsbe.</p>
+            <p class="dial__spec">Termékoldal · hirdetés · Reels</p>
+            <a class="link" href="/videogyartas/termekvideo/">Termékvideó készítés <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="dial__panel" role="tabpanel" id="dial-panel-4" aria-labelledby="dial-tab-4">
+          <div class="dial__ico ico-host"><!--icon:person--></div>
+          <div class="dial__copy">
+            <h3 class="d-3">Toborzó videó</h3>
+            <p>Megmutatja, milyen nálatok dolgozni.</p>
+            <p class="dial__spec">Karrieroldal · álláshirdetés · LinkedIn</p>
+            <a class="link" href="/videogyartas/toborzo-video/">Toborzó videó <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -113,12 +137,12 @@
     <div class="chapter__head"><span class="mono">03</span><span class="label">Így készül</span></div>
     <div class="chapter__body">
       <h2 class="d-3 chapter__title" id="ch-3">Négy lépés. Tőled csak döntés kell.</h2>
-      <ul class="list">
-        <li><b>01 – Konzultáció.</b> Te célt, közönséget és keretet adsz. Mi megmondjuk, milyen gyártás vezet oda.</li>
-        <li><b>02 – Felhasználási terv.</b> Te jóváhagyod. Mi megírjuk, melyik anyag hol, milyen formátumban fut.</li>
-        <li><b>03 – Forgatás és vágás.</b> Te egy napot adsz. Mi az előre rögzített napon átadjuk.</li>
-        <li><b>04 – Kampány és riport.</b> Te havonta döntesz. Mi futtatjuk és mérjük.</li>
-      </ul>
+      <ol class="duet" data-duet>
+        <li class="duet__step"><span class="duet__n" aria-hidden="true">01</span><b class="duet__t">Konzultáció.</b> <span class="duet__lane"><span class="duet__who">Te</span> célt, közönséget és keretet adsz.</span> <span class="duet__lane duet__lane--mi"><span class="duet__who">Mi</span> megmondjuk, milyen gyártás vezet oda.</span></li>
+        <li class="duet__step"><span class="duet__n" aria-hidden="true">02</span><b class="duet__t">Felhasználási terv.</b> <span class="duet__lane"><span class="duet__who">Te</span> jóváhagyod.</span> <span class="duet__lane duet__lane--mi"><span class="duet__who">Mi</span> megírjuk, melyik anyag hol, milyen formátumban fut.</span></li>
+        <li class="duet__step"><span class="duet__n" aria-hidden="true">03</span><b class="duet__t">Forgatás és vágás.</b> <span class="duet__lane"><span class="duet__who">Te</span> egy napot adsz.</span> <span class="duet__lane duet__lane--mi"><span class="duet__who">Mi</span> az előre rögzített napon átadjuk.</span></li>
+        <li class="duet__step"><span class="duet__n" aria-hidden="true">04</span><b class="duet__t">Kampány és riport.</b> <span class="duet__lane"><span class="duet__who">Te</span> havonta döntesz.</span> <span class="duet__lane duet__lane--mi"><span class="duet__who">Mi</span> futtatjuk és mérjük.</span></li>
+      </ol>
       <p>Egy kapcsolattartód van a konzultációtól a riportig. Nincs saját stúdiónk: oda megyünk, ahol a történet van, a telephelyedre, az irodádba vagy külső helyszínre, az egész országban.</p>
     </div>
   </div>

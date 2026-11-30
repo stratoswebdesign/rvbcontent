@@ -65,6 +65,7 @@ python3 tools/make-images.py
 ```
 
 - **`build-pages.py`:** minden oldalt a `tools/pages/` és `tools/partials/` forrásokból generál, beágyazza az ikonokat, és elkészíti a sitemap.xml-t, az llms.txt-t és a régi címek átirányító oldalait.
+- **Szolgáltatásoldalak (`"service"` meta):** a build ezekre külön betölti az `assets/css/svc.css`-t és az `assets/js/svc.js`-t. Saját elemek: filmtípus-tárcsa (/videogyartas/), kihúzott forgatókönyv (imázsfilm), megálló hírfolyam és 6/15/30 mp-es vágások (reklámfilm), forgótányér 16:9 → 4:5 → 9:16 kerettel (termékvideó), élességállítás (toborzó videó), negyedéves tartalomnaptár (social), két csapat vs. egy kör (hirdetéskezelés), kontaktlap (céges fotózás). Közös: hero-jelvény 3D ikonnal, formátumjelek a táblákban, Te / Mi folyamat, számláló árak, fejezet-előrehaladás. JS nélkül és csökkentett mozgásnál minden a végső állapotában látszik.
 - **`check-site.py`:** ellenőrzi a belső linkeket, az asseteket, a duplikált id-ket, a látható helyőrzőket és a külső erőforrásokat.
 - **`make-images.py`:** elkészíti az OG-képet és a borítót; macOS-en fut (qlmanage, sips).
 
